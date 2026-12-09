@@ -8,6 +8,7 @@
 <samp><a href="https://github.com/ScriptSmith/topwords">topwords</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> The top 3 million+ English words in Project Gutenberg, with their frequencies<br>
 <samp><a href="https://github.com/ScriptSmith/tart">tart</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Text art renderer for the terminal<br>
 <samp><a href="https://github.com/ScriptSmith/brisbus">brisbus</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Live Brisbane public transport map<br>
+<samp><a href="https://github.com/ScriptSmith/transcribe">transcribe</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Private, on-device speech to text in the browser<br>
 <samp><a href="https://github.com/ScriptSmith/network-graph-viewer">network-graph-viewer</a>&nbsp;&nbsp;</samp> Turn a spreadsheet edge list into an interactive network graph<br>
 <samp><a href="https://github.com/ScriptSmith/compurl">compurl</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Decode, edit and compare URLs, curl commands and shell commands part by part<br>
 <samp><a href="https://github.com/ScriptSmith/daq">daq</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> DIY AirGradient Air Quality Monitor with AWS IoT Core and Amazon Timestream<br>
