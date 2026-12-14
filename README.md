@@ -16,4 +16,5 @@
 <samp><a href="https://github.com/ScriptSmith/copilot-usage-cli">copilot-usage-cli</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Report GitHub Copilot CLI AIC usage from local session logs<br>
 <samp><a href="https://github.com/ScriptSmith/copilot-usage">copilot-usage</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> GNOME Shell extension that reports GitHub Copilot CLI AIC usage<br>
 <samp><a href="https://github.com/ScriptSmith/ports-view">ports-view</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> GNOME Shell extension that shows your active ports<br>
-<samp><a href="https://github.com/ScriptSmith/rembro">rembro</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Open a browser that uses the network of an SSH host, container, VM or Kubernetes pod
+<samp><a href="https://github.com/ScriptSmith/rembro">rembro</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Open a browser that uses the network of an SSH host, container, VM or Kubernetes pod<br>
+<samp><a href="https://github.com/ScriptSmith/ayyceedee">ayyceedee</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> cd into the scratch, artifact and state directories of your coding agents' sessions
