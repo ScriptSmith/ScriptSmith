@@ -1,6 +1,7 @@
 #### Projects
 
 <samp><a href="https://github.com/hadriangateway/hadrian">hadrian</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Open-source AI Gateway, all enterprise features included.<br>
+<samp><a href="https://github.com/insulr/insulr">insulr</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Terminals, browsers, and other apps side by side in one window, for Linux<br>
 <samp><a href="https://github.com/ScriptSmith/hypercube">hypercube</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Games, visualisations and learning pieces for large multi-touch installations<br>
 <samp><a href="https://github.com/ScriptSmith/instamancer">instamancer</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Scrape Instagram's API with Puppeteer<br>
 <samp><a href="https://github.com/ScriptSmith/reaper">reaper</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp> Scraping tool for the Facebook, Twitter, Reddit, YouTube, Pinterest and Tumblr APIs<br>
